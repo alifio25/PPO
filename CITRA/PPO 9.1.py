@@ -8,7 +8,7 @@ import csv
 # =====================================================
 
 # Lokasi gambar referensi kalibrasi
-PATH_REFERENSI = r"C:/Users/User/OneDrive\Desktop/CODE PPO_Alifio Eren/img_Daun\daun & penggaris.png"
+PATH_REFERENSI = r"C:/                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      wweewawwwwqqqqqqqqqq222wwwUsers/User/OneDrive\Desktop/CODE PPO_Alifio Eren/img_Daun\daun & penggaris.png"
 
 # Folder utama dataset
 FOLDER_DATASET = r"C:/Users/User/OneDrive\Desktop/CODE PPO_Alifio Eren/img_Daun"
